@@ -1,5 +1,5 @@
 // 1. Increment this version name whenever you update any files
-const CACHE_NAME = '1FTCC04';
+const CACHE_NAME = '1FTCC05';
 
 const ASSETS = [
   '1FTCC.html',
